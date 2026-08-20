@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; min-width: 320px; background: #f7f5f2; color: #201d1c; font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  button, input, select { font: inherit; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-black/[.055] bg-white shadow-card; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[.16em] text-stone-400; }
+  .metric-null { @apply text-stone-300; }
+  .input { @apply w-full rounded-xl border border-stone-200 bg-white px-3.5 py-3 text-sm outline-none transition placeholder:text-stone-300 focus:border-red-300 focus:ring-2 focus:ring-red-50; }
+  .thin-scroll::-webkit-scrollbar { width: 7px; height: 7px; }
+  .thin-scroll::-webkit-scrollbar-thumb { border-radius: 99px; background: #d8d2cd; }
+}
